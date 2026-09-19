@@ -12,17 +12,17 @@ architectury = "13.0.8"
 architectury-plugin = "3.4.164"
 architectury-loom = "1.9-SNAPSHOT"
 
-neoforge = "21.1.111"
-neoforge-dependency = "21.1.111" # for neoforge.mods.toml
+neoforge = "21.1.234"
+neoforge-dependency = "21.1.234" # for neoforge.mods.toml
 
 # mods
 
-hexcasting = "0.12.0-devel-pre-39"
-hexcasting-dependency = "0.12.0-devel-pre-39"
+hexcasting = "0.12.0-devel-pre-53"
+hexcasting-dependency = "0.12.0-devel-pre-53"
 
 paucal = "0.7.1-pre-27"
 
-patchouli = "1.21.1-92-NEOFORGE"
+patchouli = "1.21.1-93-NEOFORGE"
 
 mixinExtras = "0.5.0"
 clothConfig = "15.0.130"

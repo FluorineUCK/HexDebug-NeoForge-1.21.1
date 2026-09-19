@@ -51,7 +51,7 @@ side = "BOTH"
 [[dependencies.hexdebug]]
 modId = "hexcasting"
 type = "required"
-versionRange = "[0.12.0-devel-pre-35,)"
+versionRange = "[0.12.0-devel-pre-53]"
 ordering = "NONE"
 side = "BOTH"
 

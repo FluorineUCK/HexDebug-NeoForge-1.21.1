@@ -20,6 +20,7 @@ import gay.`object`.hexdebug.hexcompat.deserializeIota
 import gay.`object`.hexdebug.utils.getWrapping
 import gay.`object`.hexdebug.utils.letPushPose
 import gay.`object`.hexdebug.utils.simpleString
+import gay.`object`.hexdebug.utils.sigsEqual
 import net.minecraft.client.gui.GuiGraphics
 import net.minecraft.client.renderer.GameRenderer
 

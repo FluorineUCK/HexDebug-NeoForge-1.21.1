@@ -261,7 +261,7 @@ object HexDebugRuntimeProbe {
             MsgSplicingTableNewDataS2C,
             level,
         )
-        val pattern = HexPattern.fromAngles("aqwed", HexDir.EAST)
+        val pattern = HexPattern.fromAngleString("aqwed", HexDir.EAST)
         assertPacketRoundTrip(MsgSplicingTableNewStaffPatternC2S(pattern, 5), MsgSplicingTableNewStaffPatternC2S, level)
         assertPacketRoundTrip(
             MsgSplicingTableNewStaffPatternS2C(ResolvedPatternType.ESCAPED, 5),
@@ -495,7 +495,7 @@ object HexDebugRuntimeProbe {
         require(readDoubleList(editTable, level) == listOf(4.0, 6.0)) { "redo did not reapply the deletion" }
 
         editTable.writeSelection(Selection.edge(1))
-        val pattern = HexPattern.fromAngles("aqw", HexDir.EAST)
+        val pattern = HexPattern.fromAngleString("aqw", HexDir.EAST)
         require(editTable.drawPattern(player, pattern, 0) == ResolvedPatternType.ESCAPED) {
             "drawing a valid pattern failed"
         }

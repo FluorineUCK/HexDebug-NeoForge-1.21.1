@@ -24,8 +24,8 @@ hexdebugModDependencies {
 
 dependencies {
     neoForge(libs.neoforge)
-    compileOnly(files(rootProject.file("libs/hexcasting-neoforge-1.21.1-0.12.0-devel-pre-39.jar")))
-    runtimeOnly(files(rootProject.file("libs/hexcasting-neoforge-1.21.1-0.12.0-devel-pre-39.jar")))
+    compileOnly(files(rootProject.file("libs/hexcasting-neoforge-1.21.1-0.12.0-devel-pre-53.jar")))
+    runtimeOnly(files(rootProject.file("libs/hexcasting-neoforge-1.21.1-0.12.0-devel-pre-53.jar")))
 }
 
 val coreCommonSourceSets = project(":hexdebug-core-common").extensions.getByType<SourceSetContainer>()

@@ -5,6 +5,7 @@ import at.petrak.hexcasting.api.casting.iota.*
 import at.petrak.hexcasting.api.casting.math.HexAngle
 import at.petrak.hexcasting.api.casting.math.HexDir
 import at.petrak.hexcasting.api.casting.math.HexPattern
+import at.petrak.hexcasting.api.casting.math.HexSignature
 import gay.`object`.hexdebug.casting.iotas.CognitohazardIota
 import net.minecraft.nbt.*
 import net.minecraft.server.level.ServerLevel
@@ -116,7 +117,7 @@ private fun deserializeLegacyPattern(tag: Tag): HexPattern? = runCatching {
     val angles = (compound.get("angles") as ByteArrayTag).asByteArray.map { ordinal ->
         HexAngle.entries.getOrNull(ordinal.toInt()) ?: return null
     }.toMutableList()
-    HexPattern(start, angles)
+    HexPattern(start, HexSignature.fromAnglesStringUnchecked(angles.joinToString(separator = "") { it.toChar().toString() }))
 }.getOrNull()
 
 private fun deserializeLegacyVec3(tag: Tag): Vec3? = when (tag) {

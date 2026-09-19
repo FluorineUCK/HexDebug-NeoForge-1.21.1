@@ -1,13 +1,10 @@
-<!-- pre39-port-header:start -->
-> **NeoForge 1.21.1 · Hex Casting `0.12.0-devel-pre-39` · Branch `pre39`**
+<!-- pre53-port-header:start -->
+> **NeoForge 1.21.1 · Hex Casting `0.12.0-devel-pre-53` · Branch `pre53`**
 >
-> **原项目 / Upstream:** [https://github.com/object-Object/HexDebug](https://github.com/object-Object/HexDebug)  
-> **移植基准 / Base:** [`8fc7e24e8313dc78433138100311fd81352716e3`](https://github.com/object-Object/HexDebug/commit/8fc7e24e8313dc78433138100311fd81352716e3)  
-> **许可证 / License:** [LICENSE](LICENSE)  
-> **文档 / Documentation:** [移植说明](PORTING.md) · [上游原始文档、署名与版权清单](UPSTREAM.md)
+> Upstream: https://github.com/object-Object/HexDebug.git · Commit `8faa1a43983953867b68fd91eb3775d568e53cad`.
 >
-> This is a NeoForge port maintained by FluorineUCK, not the original upstream release. Original authorship and license notices are retained. Loader/version/build instructions in inherited upstream text describe the upstream project; the current port baseline is listed above.
-<!-- pre39-port-header:end -->
+> Unofficial source port by FluorineUCK; original authorship and licenses retained. See [PORTING.md](PORTING.md).
+<!-- pre53-port-header:end -->
 
 # HexDebug
 

@@ -457,9 +457,11 @@ class SplicingTableBlockEntity(pos: BlockPos, state: BlockState) :
         viewStartIndex = data.viewStartIndex
         clampView(data.level, data)
 
-        if (data.shouldConsumeMedia) {
-            consumeMedia()
-        }
+        finishSuccessfulWrite(
+            successfulWrite = data.shouldConsumeMedia,
+            consumeMedia = ::consumeMedia,
+            markChanged = ::sync,
+        )
     }
 
     private fun clampView(level: Level?) {

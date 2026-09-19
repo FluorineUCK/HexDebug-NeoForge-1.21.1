@@ -168,9 +168,9 @@ fun Iota.toHexpatternSource(env: CastingEnvironment, wrapEmbedded: Boolean = tru
     val iotaText = when (this) {
         is PatternIota -> {
             // don't wrap known patterns in angled brackets
-            when (pattern.angles) {
-                HexActions.OPEN_PAREN.value().prototype.angles -> "{"
-                HexActions.CLOSE_PAREN.value().prototype.angles -> "}"
+            when (pattern.signature) {
+                HexActions.OPEN_PAREN.value().prototype.signature -> "{"
+                HexActions.CLOSE_PAREN.value().prototype.signature -> "}"
                 else -> pattern.getI18nOrNull(env)?.string
             }?.let { return it }
             // but do wrap unknown ones
@@ -206,11 +206,11 @@ fun HexPattern.getI18nOrNull(env: CastingEnvironment): Component? {
         is PatternShapeMatch.PerWorld -> hexAPI.getActionI18n(lookup.key, true)
         is PatternShapeMatch.Special -> lookup.handler.name
         is PatternShapeMatch.Nothing -> {
-            val path = when (this.angles) {
-                HexActions.OPEN_PAREN.value().prototype.angles -> "open_paren"
-                HexActions.CLOSE_PAREN.value().prototype.angles -> "close_paren"
-                HexActions.ESCAPE.value().prototype.angles -> "escape"
-                HexActions.UNDO.value().prototype.angles -> "undo"
+            val path = when (this.signature) {
+                HexActions.OPEN_PAREN.value().prototype.signature -> "open_paren"
+                HexActions.CLOSE_PAREN.value().prototype.signature -> "close_paren"
+                HexActions.ESCAPE.value().prototype.signature -> "escape"
+                HexActions.UNDO.value().prototype.signature -> "undo"
                 else -> return null
             }
             hexAPI.getActionI18n(
@@ -223,15 +223,15 @@ fun HexPattern.getI18nOrNull(env: CastingEnvironment): Component? {
 
 /** Format: `START_DIR signature` (eg. `EAST`, `NORTH_WEST aqwed`) */
 fun HexPattern.simpleString() = buildString {
-    append(startDir)
-    if (angles.isNotEmpty()) {
+    append(orientation)
+    if (signature.toAnglesString().isNotEmpty()) {
         append(" ")
-        append(anglesSignature())
+        append(signature.toAnglesString())
     }
 }
 
 fun HexPattern?.sigsEqual(other: HexPattern?): Boolean =
-    this?.angles == other?.angles
+    this?.signature == other?.signature
 
 val Color.fred get() = red.toFloat() / 255f
 val Color.fgreen get() = green.toFloat() / 255f

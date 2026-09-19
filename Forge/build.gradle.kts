@@ -52,8 +52,8 @@ hexdebugModDependencies {
     }
 }
 
-val hexcastingNeoForgeJar = rootProject.file("libs/hexcasting-neoforge-1.21.1-0.12.0-devel-pre-39.jar")
-val hexcastingNeoForgeRuntimeJar = rootProject.file("libs/hexcasting-neoforge-1.21.1-0.12.0-devel-pre-39.jar")
+val hexcastingNeoForgeJar = rootProject.file("libs/hexcasting-neoforge-1.21.1-0.12.0-devel-pre-53.jar")
+val hexcastingNeoForgeRuntimeJar = rootProject.file("libs/hexcasting-neoforge-1.21.1-0.12.0-devel-pre-53.jar")
 val paucalNeoForgeJar = rootProject.file("libs/paucal-0.7.1-pre-27+1.21.1-neoforge.jar")
 val inlineNeoForgeJar = rootProject.file("libs/inline-1.21.1-1.2.2-neoforge-devruntime.jar")
 val caelusNeoForgeJar = rootProject.file("libs/caelus-neoforge-7.0.1+1.21.1.jar")

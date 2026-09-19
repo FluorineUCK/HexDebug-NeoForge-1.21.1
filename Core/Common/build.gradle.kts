@@ -11,7 +11,7 @@ architectury {
     }
 }
 
-val hexcastingNeoForgeJar = rootProject.file("libs/hexcasting-neoforge-1.21.1-0.12.0-devel-pre-39.jar")
+val hexcastingNeoForgeJar = rootProject.file("libs/hexcasting-neoforge-1.21.1-0.12.0-devel-pre-53.jar")
 
 dependencies {
     compileOnly(files(hexcastingNeoForgeJar))
