@@ -1,0 +1,2 @@
+ff153e6bd02750e961d46bf482adb29c6acbb9f1d19c527622871b46ba2c6757  hexdebug-neoforge-0.9.0-pre68+1.21.1-SNAPSHOT.jar
+f59fd7fa114dcd07f6beb7d19344acd5f6f7e1d672eaf9401be7aa3eaf24fde7  hexdebug-neoforge-0.9.0-pre68+1.21.1-SNAPSHOT-source.zip
